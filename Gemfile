@@ -3,7 +3,7 @@ source 'https://rubygems.org'
 gem 'rails', '~> 8.0.0'
 
 gem 'activerecord-session_store', '~> 2.1'
-gem 'puma', '~> 6.0'
+gem 'puma', '~> 7.2', '>= 7.2.3'
 
 gem 'mysql2', '~> 0.5'
 
@@ -14,10 +14,10 @@ gem 'rails-html-sanitizer', '~> 1.6'
 # ruby-ldap removed in Phase 5 (Ruby 4.0 incompatible — rb_tainted_str_new removed)
 # Replace with net-ldap in a future phase if LDAP is needed
 gem 'will_paginate', '~> 4.0'
-gem 'net-ssh', '~> 7.2'
+gem 'net-ssh', '~> 7.3', '>= 7.3.5'
 gem 'rmagick', '~> 6.0', require: false
 # hpricot removed in Phase 5 (Ruby 4.0 incompatible) — replaced with nokogiri
-gem 'rubyzip', '~> 2.3', require: 'zip'
+gem 'rubyzip', '~> 3.4', require: 'zip'
 gem 'icalendar', '~> 2.10'
 gem 'render_component_vho', '3.2.1'
 gem 'dalli', '~> 3.2'
@@ -44,7 +44,7 @@ gem 'uglifier', '>= 4.0'
 gem 'coffee-rails', '~> 5.0'
 
 gem 'jquery-rails', '~> 4.6'
-gem 'jquery-ui-rails', '~> 7.0'
+gem 'jquery-ui-rails', '~> 8.0'
 gem 'jquery-timepicker-addon-rails'
 
 gem 'jquery-fileupload-rails'

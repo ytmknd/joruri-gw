@@ -23,8 +23,8 @@ for source in docker/phase1/config/*.yml; do
 done
 
 # Copy Gemfile.lock from phase config if not present in the working tree
-if [[ -f "docker/phase1/Gemfile.lock" && ! -f "Gemfile.lock" ]]; then
-  cp "docker/phase1/Gemfile.lock" "Gemfile.lock"
+if [[ -f "Gemfile.phase1.lock" && ! -f "Gemfile.lock" ]]; then
+  cp "Gemfile.phase1.lock" "Gemfile.lock"
 fi
 
 if [[ "$(id -u)" = "0" ]]; then
